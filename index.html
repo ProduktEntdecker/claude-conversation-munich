@@ -136,6 +136,18 @@
     font-size: 15px;
   }
   footer a { color: var(--accent); text-underline-offset: 3px; }
+  .btn {
+    display: block;
+    background: var(--accent);
+    color: #1a1a17;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px 18px;
+    border-radius: 8px;
+  }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
   @media (max-width: 420px) {
     body { font-size: 16px; }
     .cols { grid-template-columns: 1fr; }
@@ -201,6 +213,12 @@
     <p class="eyebrow" style="margin:0">Your table&rsquo;s one sentence, at 20:30</p>
     <p class="sentence">Munich finds hope in hard questions by tackling <b>_____________</b> first.</p>
     <p class="muted">One sentence per table. Your reader reads it out at 20:40, and the nine sentences are the brief for the Impact Lab on Thursday.</p>
+  </section>
+
+  <section>
+    <h2>Where your answers go</h2>
+    <p class="muted">The person who writes opens this once and sends it at 20:30, when your table has its sentence. One entry per table, and no names: the table number and what the table said is enough. The nine sentences become the brief for Thursday.</p>
+    <p><a class="btn" href="https://tally.so/r/OQ59QA">Open the table form</a></p>
   </section>
 
   <section>
