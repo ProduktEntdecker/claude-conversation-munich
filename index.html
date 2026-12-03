@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Table sheet &middot; Claude Conversation Munich, 8 December 2026</title>
+<meta name="description" content="The table sheet for the Claude Conversation on 8 December 2026 in Munich: one question, five questions per table, and the one sentence each table writes.">
+<meta property="og:title" content="Claude Conversation Munich: table sheet">
+<meta property="og:description" content="How does AI make Munich's Mittelstand more productive and competitive? The sheet for your table.">
+<meta name="robots" content="noindex">
+<style>
+  /* Tokens taken from impactlab-munich-portal, the participant page of the
+     Claude Impact Lab Munich (June 2026): same palette, same system fonts, no
+     webfont. Deliberately dark only, like the portal, and laid out for a phone
+     held in a dim room rather than for a laptop. */
+  :root {
+    --bg: #1a1a17;
+    --card: #23231f;
+    --ink: #f5f1e8;
+    --muted: #b8b2a3;
+    --accent: #d97757;
+    --accent-deep: #cc785c;
+    --line: #39362f;
+    --chip: #2d2a24;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding-left: max(18px, env(safe-area-inset-left, 0px));
+    padding-right: max(18px, env(safe-area-inset-right, 0px));
+    padding-block: calc(env(safe-area-inset-top, 0px) + 32px) calc(env(safe-area-inset-bottom, 0px) + 56px);
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+  }
+  .eyebrow {
+    margin: 0 0 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(25px, 6.4vw, 36px);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  h2 { margin: 0; font-size: 19px; font-weight: 700; text-wrap: balance; }
+  h3 { margin: 0; font-size: 17px; font-weight: 600; }
+  p { margin: 0; }
+  section { display: flex; flex-direction: column; gap: 14px; }
+  .muted { color: var(--muted); font-size: 15.5px; }
+  .start {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 18px 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .start ol { margin: 0; padding-left: 22px; display: grid; gap: 9px; }
+  .start li::marker { color: var(--accent); font-weight: 700; }
+  .q {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .q .num {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 4px; }
+  .col {
+    border: 1px dashed var(--line);
+    border-radius: 6px;
+    padding: 9px 10px 14px;
+    min-width: 0;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .card-out {
+    border: 2px solid var(--accent-deep);
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .sentence { font-size: 20px; font-weight: 600; line-height: 1.4; text-wrap: balance; }
+  .sentence b { color: var(--accent); }
+  .clock { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+  .clock div {
+    display: grid;
+    grid-template-columns: 4.6rem minmax(0, 1fr);
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .clock time { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 600; font-size: 15.5px; }
+  .clock span { font-size: 15.5px; }
+  footer {
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  footer a { color: var(--accent); text-underline-offset: 3px; }
+  @media (max-width: 420px) {
+    body { font-size: 16px; }
+    .cols { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Claude Conversation &middot; Tue 8 December &middot; Munich</p>
+    <h1>How does AI make Munich&rsquo;s Mittelstand, its small and mid-sized companies, more productive and competitive?</h1>
+  </header>
+
+  <section class="start">
+    <h2>Three things before you discuss anything</h2>
+    <ol>
+      <li>The person who arrived last at your table writes, and notes your table number.</li>
+      <li>Pick someone who reads your table&rsquo;s one sentence out loud at 20:40.</li>
+      <li>Go around the table once: your name, your company or your office, and one place where AI has already turned up in your work, if it has. Nobody comments until everyone has spoken.</li>
+    </ol>
+    <p class="muted">There is no moderator at your table. This sheet is the moderator, and the time is called from the front.</p>
+  </section>
+
+  <section>
+    <h2>Round 1, until 19:30</h2>
+    <div class="q">
+      <p class="num">01</p>
+      <h3>What does this mean for us, here?</h3>
+      <p class="muted">Not AI in general: this company, this workshop floor, this office. What is already changing, and who notices it first?</p>
+    </div>
+    <div class="q">
+      <p class="num">02</p>
+      <h3>What are we hoping for, and what are we worried about?</h3>
+      <p class="muted">Be concrete. A number, a process, a job, a customer. Not the headlines.</p>
+      <div class="cols">
+        <div class="col">Hopes</div>
+        <div class="col">Worries</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Round 2, from 19:50</h2>
+    <div class="q">
+      <p class="num">03</p>
+      <h3>What can we do about it?</h3>
+      <p class="muted">Think at every scale: what one company could try next month, and what Munich&rsquo;s Mittelstand could build together.</p>
+    </div>
+    <div class="q">
+      <p class="num">04</p>
+      <h3>What stands in our way?</h3>
+      <p class="muted">Time, money, know-how, permission, data. Which one weighs most where you work?</p>
+    </div>
+    <div class="q">
+      <p class="num">05</p>
+      <h3>Where do we start?</h3>
+      <p class="muted">Of everything said tonight: what is small enough to start, and big enough to matter?</p>
+    </div>
+  </section>
+
+  <section class="card-out">
+    <p class="eyebrow" style="margin:0">Your table&rsquo;s one sentence, at 20:30</p>
+    <p class="sentence">Munich finds hope in hard questions by tackling <b>_____________</b> first.</p>
+    <p class="muted">One sentence per table. Your reader reads it out at 20:40, and the nine sentences are the brief for the Impact Lab on Thursday.</p>
+  </section>
+
+  <section>
+    <h2>The evening</h2>
+    <div class="clock">
+      <div><time>18:30</time><span>Welcome, and the question</span></div>
+      <div><time>18:45</time><span>Round 1: questions 01 and 02</span></div>
+      <div><time>19:30</time><span>Break, 20 minutes. Food outside</span></div>
+      <div><time>19:50</time><span>Round 2: questions 03 to 05</span></div>
+      <div><time>20:30</time><span>Your table writes its one sentence</span></div>
+      <div><time>20:40</time><span>Every table reads its sentence</span></div>
+      <div><time>21:00</time><span>End</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>This sheet is in English and so is the evening. Answer in German if that is how you think: your table will understand you, and any language works on the sheet.</p>
+    <p>Venue: KI-Campus Tucherpark, Sederanger 5. Part of the Claude Community House Munich, 8 to 10 December. The Impact Lab on Thursday takes on what comes out of tonight: <a href="https://cchmuc.com">cchmuc.com</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
