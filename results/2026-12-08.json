@@ -4,7 +4,7 @@
   "venue": "KI-Campus Tucherpark, Sederanger 5, Munich",
   "tables_total": 9,
   "tables_filed": 5,
-  "note": "One entry per table, no names: the table number and what the table said, verbatim, including typos. Four of the nine tables did not file a sheet, so this is five tables and not the whole room. A null answer means that table left the question blank. Source: the table form, Tally OQ59QA.",
+  "note": "One entry per table, no names: the table number and what the table said, verbatim, including typos. The promise was about the people in the room, so no participant is named and no table's employer is identifiable. A company a table named as an example of something, such as Waymo at table 1, stays as written. Four of the nine tables did not file a sheet, so this is five tables and not the whole room. A null answer means that table left the question blank. Source: the table form, Tally OQ59QA.",
   "questions": {
     "01_meaning": "01 What does this mean for us, here?",
     "02_hopes": "02 What are we hoping for?",
