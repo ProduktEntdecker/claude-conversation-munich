@@ -1,0 +1,16 @@
+{
+  "event": "Claude Conversation Munich",
+  "date": "2026-12-08",
+  "venue": "KI-Campus Tucherpark, Sederanger 5, Munich",
+  "tables_total": 9,
+  "tables_filed": 5,
+  "stem": "Munich finds hope in hard questions by tackling _____ first.",
+  "note": "Each table completed the stem and read its sentence out to the room at 20:40. These five were said aloud by design, which is why they are the part that is published. The six working answers behind each sentence are not: the table number would tie them back to a group of people who had introduced themselves and their workplaces to each other, and one table's answers concern a named role being automated away. Four of the nine tables filed no sheet, so these are five sentences and not the whole room. Sorted alphabetically, not in table order. Source: the table form, Tally OQ59QA.",
+  "sentences": [
+    "Build a digital secretary for small companies that can't afford a human one.",
+    "Bureaucracy",
+    "job uncertainty",
+    "Munich finds hope in hard questions by tackling Bavarian industry specific enablement first.",
+    "tackling the work nobody wants to do first."
+  ]
+}
