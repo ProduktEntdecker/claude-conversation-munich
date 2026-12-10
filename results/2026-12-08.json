@@ -4,66 +4,13 @@
   "venue": "KI-Campus Tucherpark, Sederanger 5, Munich",
   "tables_total": 9,
   "tables_filed": 5,
-  "note": "One entry per table, no names: the table number and what the table said, verbatim, including typos. The promise was about the people in the room, so no participant is named and no table's employer is identifiable. A company a table named as an example of something, such as Waymo at table 1, stays as written. Four of the nine tables did not file a sheet, so this is five tables and not the whole room. A null answer means that table left the question blank. Source: the table form, Tally OQ59QA.",
-  "questions": {
-    "01_meaning": "01 What does this mean for us, here?",
-    "02_hopes": "02 What are we hoping for?",
-    "02_worries": "02 What are we worried about?",
-    "03_actions": "03 What can we do about it?",
-    "04_obstacles": "04 What stands in our way?",
-    "05_start": "05 Where do we start?",
-    "sentence": "Your table's one sentence, completing: Munich finds hope in hard questions by tackling _____ first."
-  },
-  "tables": [
-    {
-      "table": 1,
-      "01_meaning": "Job losses, cuts in automotive,",
-      "02_hopes": "20 hour week (less work for people), reduced costs for products and services (like Waymo), lower rent and real estate, general basic income",
-      "02_worries": "economic bubbles, unemployment, hypercapitalism, destruction of IP",
-      "03_actions": null,
-      "04_obstacles": "Bureaucracy like Permissions",
-      "05_start": "Faster permissions by digitalization of legal system and bureaucracy, use bureaucracy as a service",
-      "sentence": "Bureaucracy"
-    },
-    {
-      "table": 2,
-      "01_meaning": "Human interaction, real life perspective, different industries but same overall feeling vis-à-vis AI",
-      "02_hopes": "Creating value, learning from each other, understanding potential, removing boring from work, more cohesive strategy within company departments, integrating interns and juniors in workplace",
-      "02_worries": "Increased output from AI vs quality products/services, cost of AI in the future, need for faster decision making, harder integration in workforce for juniors, professionals becoming redundant",
-      "03_actions": "Better communication from top level management regarding AI adoption, leadership should align to AI expertise, change management for customer success, create and educate the community around AI, follow up on the results, focus on your expertise, core value",
-      "04_obstacles": "Foggy Know how, fear of new things,",
-      "05_start": "IHK courses with users of AI in various industries or professions, more Claude community events with showcases, create awareness",
-      "sentence": "Munich finds hope in hard questions by tackling Bavarian industry specific enablement first."
-    },
-    {
-      "table": 3,
-      "01_meaning": "AI is like electricity, in the future needed by everyone.",
-      "02_hopes": "Assistance for small businesses who can't afford a human secretary, to get an AI one.",
-      "02_worries": "Layoffs, no trust in data security (of AI), what to do in the future (will there be still work?)",
-      "03_actions": "Transfer human knowledge into documentation usable by AI, to preserve knowledge of layed of people. Sell it back to the enterprises. Offer trainings and best practices, understanding what AI can do.",
-      "04_obstacles": "Fears of humans (data privacy, legal topics), budget of clients",
-      "05_start": "Find a good secretary. ;-)\nAttend meetups and claude events to find inspiration.",
-      "sentence": "Build a digital secretary for small companies that can't afford a human one."
-    },
-    {
-      "table": 4,
-      "01_meaning": null,
-      "02_hopes": "Get rid of monkey work. Free up time,. Turns up positive at the end. Have time more enhance yourself more meaningful things. Keep up reading the ai slop. Get rid of legacy things. AI will speed up development of finding solutions like medicine, chemistry, math, physics,etc. Increase capabilities and competeness.",
-      "02_worries": "Problem of multitasking and burnout, as everythigs is getting faster and faster. Too much AI slop Humans does not find sense in their lives. AI will get bad or an opponent.",
-      "03_actions": "Bring AI in every department in companies, so everyone can keep up with the new speed. Automate the processes. Start Building Knowledge base with the help of AI, use Ai to support it.Find where knowledge is available. Motivate the team to share knowledge.",
-      "04_obstacles": "DSGVO. EU AI Act. Money, Hardware for AI. Cheaper energy. Regulatory rules. Beeing overwhelmed to get into AI and the speed of development and change.",
-      "05_start": null,
-      "sentence": "tackling the work nobody wants to do first."
-    },
-    {
-      "table": 5,
-      "01_meaning": "AI can give us a first draft in minutes, and the colleague who checks it is the first to know whether it actually saved us time.",
-      "02_hopes": "We hope a tender team can spend less of its day comparing documents and more of it figuring out what the customer needs.",
-      "02_worries": "If comparing documents is someone’s whole job, what will that person do once we automate it?",
-      "03_actions": "Give the people doing the work time to test AI and a say in how their roles change, then invite other Munich firms to share what they’ve learned.",
-      "04_obstacles": "It’s hard to ask people to show us what they could automate when they’re unsure what that means for their jobs.",
-      "05_start": "Pick one completed tender, try AI on the same documents, and ask the team what it caught, what it missed, and how much time they saved after checking it.",
-      "sentence": "job uncertainty"
-    }
+  "stem": "Munich finds hope in hard questions by tackling _____ first.",
+  "note": "Each table completed the stem and read its sentence out to the room at 20:40. These five were said aloud by design, which is why they are the part that is published. The six working answers behind each sentence are not: the table number would tie them back to a group of people who had introduced themselves and their workplaces to each other, and one table's answers concern a named role being automated away. Four of the nine tables filed no sheet, so these are five sentences and not the whole room. Sorted alphabetically, not in table order. Source: the table form, Tally OQ59QA.",
+  "sentences": [
+    "Build a digital secretary for small companies that can't afford a human one.",
+    "Bureaucracy",
+    "job uncertainty",
+    "Munich finds hope in hard questions by tackling Bavarian industry specific enablement first.",
+    "tackling the work nobody wants to do first."
   ]
 }
